@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+tests/*.js
+tests/*.js.map
+tests/*.d.ts
+tests/*.d.ts.map
